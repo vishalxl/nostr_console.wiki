@@ -22,4 +22,5 @@ As Member of Group
 1. If someone has added you to a encrypted group, you will see that channel listed in the encrypted menu section. 
 2. You can join any of such channels by choosing 'join an encrypted channel' from menu, and then entering the channel name or first few letters of the channel id. 
 
-1. 
+Screenshots
+----------- 
