@@ -1,0 +1,40 @@
+
+# Introduction to Basic Nostr Console
+
+The basic flow of the Nostr Console application is the following: You can invoke the application with a --prikey option, giving it your private key. This allows you to use this app as a Nostr client, where you can send events, as well as read them. Relays are hard-coded into the app right now, and multiple relays are used. 
+
+After you exit the app for the first time ( at end of its first invocation) the app will store all the events it has received in a file in pwd which by default is named "all_nostr_events.txt". The name does not imply that it has ALL nostr events, but only it has all the events that have been received by this client till now.
+
+On next invocations, the app will read events from the file, and also fetch new events from the relays. And if it gets new events, it will show them as notifications. 
+
+The name of file is controlled by --file flag. Which will prove useful when you want to use the client with multiple accounts. 
+
+# Some Useful Tips 
+
+## Create shortcuts to Nostr Console
+
+On windows, you can easily create a shortcut on desktop or anywhere else. A shortcut to Nostr Console executable, with arguments as required, will make it easy for you to invoke the application by just a click. An example of how it looks like is [seen here](https://twitter.com/vishalxl/status/1575617243261435904). 
+
+Similar steps can be taken in other operating systems, though their shortcuts may take different forms and even different names. 
+
+
+## Use Multiple Accounts with Nostr Console
+
+A single instance of Nostr Console can only handle or work with a single account. However, you can invoke multiple nostr console applications with different accounts at the same time, and all those applications will work independently. Its important in such cases to give different --file arguments to each invocation ( otherwise multiple instances will/may write to same file and corrupt it).
+
+One can also create multiple shortcuts, where each shortcut is for a different account. 
+
+## Use Windows Terminal 
+
+On Windows, this is a useful console program, and it even prints emojis. 
+
+It can be invoked through a shortcut too, whose command line would look like (you'd need to change the nostr_console_win64.exe path though: 
+
+```C:\Users\Vishal\AppData\Local\Microsoft\WindowsApps\wt.exe C:\Users\GitHub\nostr_console\bin\nostr_console_win64.exe --file=account1_events_file.txt --prikey=deadbeafdeadbeafdeadbeafdeadbeafdeadbeafdeadbeafdeadbeafdeadbeaf``` 
+
+
+
+
+
+
+
