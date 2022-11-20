@@ -24,3 +24,7 @@ As Member of Group
 
 Screenshots
 ----------- 
+
+How a group looks:
+<img width="1280" alt="2022-11-20 (4)" src="https://user-images.githubusercontent.com/64505169/202903022-eaab66cc-7efc-4887-80a1-0e801637d5e4.png">
+
