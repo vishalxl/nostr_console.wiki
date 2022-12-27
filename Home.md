@@ -18,7 +18,7 @@ The name of file is controlled by --file flag. Which will prove useful when you 
 
 Right now, there are three types of public rooms found in the 'public channels' section: 
 
-a) public channel of kind 4x, which is what the Heidelberg room is
-b) #t tags like #work etc, which are actually kind 1 messages with that particular tags, shown as 'rooms'
-c) #location tags with values such as usa, india, which are also given their own rooms.
+1. public channel of kind 4x, which is what the Heidelberg room is
+2. #t tags like #work etc, which are actually kind 1 messages with that particular tags, shown as 'rooms'
+3. #location tags with values such as usa, india, which are also given their own rooms.
 
