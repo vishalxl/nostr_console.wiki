@@ -13,3 +13,12 @@ After you exit the app for the first time ( at end of its first invocation) the 
 On next invocations, the app will read events from the file, and also fetch new events from the relays. And if it gets new events, it will show them as notifications.
 
 The name of file is controlled by --file flag. Which will prove useful when you want to use the client with multiple accounts.
+
+## Public channels
+
+Right now, there are three types of public rooms found in the 'public channels' section: 
+
+a) public channel of kind 4x, which is what the Heidelberg room is
+b) #t tags like #work etc, which are actually kind 1 messages with that particular tags, shown as 'rooms'
+c) #location tags with values such as usa, india, which are also given their own rooms.
+
