@@ -14,6 +14,12 @@ On next invocations, the app will read events from the file, and also fetch new 
 
 The name of file is controlled by --file flag. Which will prove useful when you want to use the client with multiple accounts.
 
+## Notifications and Updates
+
+whenever the user moves from one menu to other, or even press enter when in a 'room', then a 300 mili-second delay is taken to process all the events received since last such refresh, and notifications are printed/updated.
+
+So if you want to see updates, or new events, you should press some menu to give the control back to the app, when it will show/print any notifications if applicable. 
+
 ## Public channels
 
 Right now, there are three types of public rooms found in the 'public channels' section: 
