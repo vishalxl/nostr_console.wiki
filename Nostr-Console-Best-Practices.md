@@ -16,9 +16,9 @@ A single instance of Nostr Console can only handle or work with a single account
 
 One can also create multiple shortcuts, where each shortcut is for a different account. 
 
-## Use Windows Terminal 
+## Use Better Terminals
 
-On Windows, this is a useful console program, and it even prints emojis. 
+On Windows, Windows Terminal is a useful console program, and it even prints emojis. 
 
 It can be invoked through a shortcut too, whose command line would look like (you'd need to change the nostr_console_win64.exe path and even the wt.exe path though): 
 
