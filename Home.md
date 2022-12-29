@@ -24,7 +24,8 @@ So if you want to see updates, or new events, you should press some menu to give
 
 Right now, there are three types of public rooms found in the 'public channels' section: 
 
-1. public channel of kind 4x, which is what the Heidelberg room is
+1. public channel of kind 4x, which is what the 'nostr' and 'nostr_console' rooms are
 2. #t tags like #work etc, which are actually kind 1 messages with that particular tags, shown as 'rooms'
 3. #location tags with values such as usa, india, which are also given their own rooms.
 
+Any of these can be entered by writing their id or name, or portions/prefixes thereofs.
