@@ -28,6 +28,8 @@ It can be invoked through a shortcut too, whose command line would look like (yo
 
 The --width=N will make the application use N number of columns in the terminal. The default is 120. So if you see lot of screen empty on left and right of the displayed text, then you can use this setting to make it use more screen. This [thread](https://twitter.com/vishalxl/status/1593498057013764100) has some screenshots too. 
 
+To get the full width of terminal ( on linux etc) use the command line argument: -w \`tput cols\`
+
 ## Go directly to a specific channel
 
 Typing the following command on bash/linux will take you straight to the '#nostr console' public channel ( whose channel id starts with 52ca). You can add your --prikey too.
